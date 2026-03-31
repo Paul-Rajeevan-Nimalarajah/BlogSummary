@@ -1,0 +1,45 @@
+{
+  "object": "database",
+  "id": "324aee83-d59d-8093-b092-ef72fc79898e",
+  "title": [
+    {
+      "type": "text",
+      "text": {
+        "content": "Blog Knowledge Base",
+        "link": null
+      },
+      "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+      },
+      "plain_text": "Blog Knowledge Base",
+      "href": null
+    }
+  ],
+  "description": [],
+  "parent": {
+    "type": "workspace",
+    "workspace": true
+  },
+  "is_inline": false,
+  "in_trash": false,
+  "is_locked": false,
+  "created_time": "2026-03-15T00:23:47.442+00:00",
+  "last_edited_time": "2026-03-15T01:16:34.399+00:00",
+  "data_sources": [
+    {
+      "id": "324aee83-d59d-80f4-bb2b-000bf323e539",
+      "name": "Blog Knowledge Base"
+    }
+  ],
+  "icon": null,
+  "cover": null,
+  "url": "https://www.notion.so/324aee83d59d8093b092ef72fc79898e",
+  "public_url": null,
+  "archived": false,
+  "request_id": "db81648c-142a-4039-9eac-3573969c9261"
+}
